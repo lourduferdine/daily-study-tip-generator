@@ -43,8 +43,7 @@ The application name is stored as an environment variable instead of being direc
 ```
 
 ## 6. Deployed Cloudflare URL
-
-Paste your deployed Cloudflare Worker URL here.
+https://daily-study-tip.lourduferdine.workers.dev/
 
 ## 7. Project Files
 
